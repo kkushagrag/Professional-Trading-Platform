@@ -9,3 +9,4 @@ pandas-ta>=0.3.14b0
 newsapi-python>=0.2.6
 vaderSentiment>=3.3.2
 requests>=2.31.0
+ipython>=8.0.0
